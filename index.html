@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Koushini R | Portfolio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f6efe8; /* nude cream */
+}
+
+/* MAIN CONTAINER */
+.portfolio{
+    max-width:1100px;
+    margin:40px auto;
+    background:#fdf6ee;
+    border-radius:18px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.15);
+    overflow:hidden;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    align-items:center;
+    padding:35px;
+    background:#4b2e2b; /* dark brown */
+    color:#fff;
+}
+
+.profile-img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    border:6px solid #fdf6ee;
+    object-fit:cover;
+}
+
+.upload-link{
+    display:block;
+    margin-top:10px;
+    font-size:14px;
+    color:#ffe4c4;
+    text-decoration:none;
+}
+
+.upload-link:hover{
+    text-decoration:underline;
+}
+
+.header-info{
+    margin-left:30px;
+}
+
+.header-info h1{
+    font-weight:700;
+}
+
+.header-info h4{
+    font-weight:400;
+    opacity:0.9;
+}
+
+/* LEFT PANEL */
+.left-panel{
+    background:#4b2e2b;
+    color:#fff;
+    padding:30px;
+}
+
+.left-panel p{
+    margin-bottom:12px;
+}
+
+/* SECTION TITLE */
+.section-title{
+    font-weight:600;
+    color:#4b2e2b;
+    margin-bottom:15px;
+    position:relative;
+}
+
+.section-title::after{
+    content:"";
+    width:40px;
+    height:3px;
+    background:#4b2e2b;
+    position:absolute;
+    bottom:-6px;
+    left:0;
+}
+
+/* CONTENT */
+.content{
+    padding:30px;
+}
+
+/* PROGRESS */
+.progress{
+    height:10px;
+    border-radius:20px;
+}
+
+.progress-bar{
+    background:#4b2e2b;
+}
+
+/* ICON STYLE */
+.icon{
+    margin-right:8px;
+    color:#ffe4c4;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#4b2e2b;
+    color:#fff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="portfolio">
+
+    <!-- HEADER -->
+    <!-- HEADER -->
+<div class="header">
+    <div>
+        <img id="profileImg" src="https://via.placeholder.com/200" class="profile-img" alt="Profile">
+        <br>
+        <a href="#" class="upload-link" onclick="document.getElementById('uploadInput').click(); return false;">
+            <i class="bi bi-upload"></i> Upload Image
+        </a>
+        <input type="file" id="uploadInput" style="display:none" accept="image/*" onchange="previewImage(event)">
+    </div>
+
+    <div class="header-info">
+        <h1>Koushini R</h1>
+        <h4>2nd Year BCA Student</h4>
+    </div>
+</div>
+
+<script>
+function previewImage(event) {
+    const input = event.target;
+    const reader = new FileReader();
+    reader.onload = function() {
+        const img = document.getElementById('profileImg');
+        img.src = reader.result; // Update profile image
+    }
+    if (input.files[0]) {
+        reader.readAsDataURL(input.files[0]);
+    }
+}
+</script>
+
+
+    <div class="row g-0">
+
+        <!-- LEFT -->
+        <div class="col-md-4 left-panel">
+            <h5 class="mb-3">Contact</h5>
+            <p><i class="bi bi-telephone icon"></i> 9032314715</p>
+            <p><i class="bi bi-envelope icon"></i> koushini278@gmail.com</p>
+            <p><i class="bi bi-geo-alt icon"></i> Andhra Pradesh, India</p>
+
+            <hr>
+
+            <h5 class="mb-3">Skills & Hobbies</h5>
+            <p>✔ Communication</p>
+            <p>✔ Blogging</p>
+            <p>✔ Travelling</p>
+            <p>✔ Reading</p>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="col-md-8 content">
+
+            <!-- OBJECTIVE -->
+            <h5 class="section-title">Objective</h5>
+            <p>
+                Aspiring Full Stack Developer with a strong interest in creating
+                visually appealing, responsive, and user-friendly web applications.
+            </p>
+
+            <hr>
+
+            <!-- EXPERIENCE -->
+            <h5 class="section-title">Experience</h5>
+            <p><strong>Student Intern</strong> – 2026-Present</p>
+            <ul>
+                <li>Designed modern UI layouts</li>
+                <li>Built responsive websites using Bootstrap</li>
+            </ul>
+
+            <hr>
+
+            <!-- SKILLS -->
+            <h5 class="section-title">Expertise</h5>
+
+            <p>HTML & CSS</p>
+            <div class="progress mb-3">
+                <div class="progress-bar" style="width:90%"></div>
+            </div>
+
+            <p>Bootstrap</p>
+            <div class="progress mb-3">
+                <div class="progress-bar" style="width:85%"></div>
+            </div>
+
+            <p>Python & Django</p>
+            <div class="progress mb-3">
+                <div class="progress-bar" style="width:80%"></div>
+            </div>
+
+            <hr>
+
+            <!-- EDUCATION -->
+            <h5 class="section-title">Education</h5>
+            <p><strong>BCA – Computer Applications</strong><br>
+            2023-2026 (2nd Year)</p>
+
+            <hr>
+
+            <!-- CERTIFICATION -->
+            <h5 class="section-title">Certifications</h5>
+            <ul>
+                <li>Web Development Certificate – 2024</li>
+                <li>Freelancing Certification – iDigitalPreneur</li>
+            </ul>
+
+            <hr>
+
+            <!-- REFERENCES -->
+            <h5 class="section-title">References</h5>
+            <p>Available on request</p>
+
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Koushini R | Portfolio
+    </footer>
+
+</div>
+
+</body>
+</html>
